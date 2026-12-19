@@ -6,13 +6,13 @@
 </a>
 
 <p align="center">
-  <a href="https://github.com/keisyaahm/FP-IoT"><img width="32%" src="./assets/paketproof.svg" alt="PaketProof — pemantau paket berbasis IoT"></a>
-  <a href="https://github.com/keisyaahm/FP-SBD-StoryForge"><img width="32%" src="./assets/storyforge.svg" alt="StoryForge — menulis dan membaca fiksi lewat terminal"></a>
-  <a href="https://github.com/keisyaahm/5027251068_TaskTracker"><img width="32%" src="./assets/tasks.svg" alt="Task Tracker — pengelola tugas kuliah"></a>
+  <a href="https://github.com/keisyaahm/FP-IoT"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/keisyaahm/keisyaahm/main/assets/paketproof-mobile.svg"><img width="32%" src="./assets/paketproof.svg" alt="PaketProof — pemantau paket berbasis IoT"></picture></a>
+  <a href="https://github.com/keisyaahm/FP-SBD-StoryForge"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/keisyaahm/keisyaahm/main/assets/storyforge-mobile.svg"><img width="32%" src="./assets/storyforge.svg" alt="StoryForge — menulis dan membaca fiksi lewat terminal"></picture></a>
+  <a href="https://github.com/keisyaahm/5027251068_TaskTracker"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/keisyaahm/keisyaahm/main/assets/tasks-mobile.svg"><img width="32%" src="./assets/tasks.svg" alt="Task Tracker — pengelola tugas kuliah"></picture></a>
 </p>
 
 <details>
-<summary><strong>📂 My Documents</strong> &nbsp;·&nbsp; Tentang aku dan proyekku</summary>
+<summary><strong>📂 My Documents</strong> &nbsp;·&nbsp; Tentang aku</summary>
 
 Hai, aku Keisya! Aku mahasiswa Teknologi Informasi yang awalnya suka bikin poster. Sekarang aku merancang antarmuka di Figma dan menerjemahkannya ke kode. Kamu bisa lihat karya desain lainnya di [portofolioku](https://keisyaahm.framer.website/).
 
